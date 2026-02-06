@@ -1,0 +1,7 @@
+{
+  "name": "Controle Financeiro Premium",
+  "description": "Uma plataforma completa de gestão financeira com recursos avançados de análise, alertas e previsões inteligentes para usuários premium.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
